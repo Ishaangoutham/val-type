@@ -27,9 +27,8 @@ git clone https://github.com/Ishaangoutham/val-type.git
 cd val-type
 python val-type.py
 ```
-1. Any file whose extension doesn't match its detected binary signature will be flagged along with the extensions its header actually corresponds to.
-
 ## Example Output
+1. Any file whose extension doesn't match its detected binary signature will be flagged along with the extensions its header actually corresponds to.
 ```
 file: fake.pdf with extension .pdf does not match its signature
 the signature of the file shows that it could be:
